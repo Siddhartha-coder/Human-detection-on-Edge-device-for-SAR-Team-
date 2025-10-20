@@ -1,0 +1,14 @@
+# Core ML Framework
+tensorflow==2.16.1
+
+# Image processing & visualization
+opencv-python==4.10.0.84
+pillow==10.4.0
+matplotlib==3.9.2
+
+# Math & utilities
+numpy==1.26.4
+
+# Optional but useful for data inspection / TFRecord debugging
+pandas==2.2.2
+protobuf==4.25.3
